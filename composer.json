@@ -1,0 +1,30 @@
+{
+    "name": "vicistack/vicidial-vs-gohighlevel",
+    "description": "VICIdial vs GoHighLevel: Why Your 50-Seat Floor Can't Run on a Marketing Tool",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "gohighlevel"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-vs-gohighlevel/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialVsGohighlevel\\": "src/"
+        }
+    }
+}
